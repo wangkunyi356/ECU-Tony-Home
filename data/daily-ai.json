@@ -1,41 +1,71 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02 12:18:27",
-  "count": 54,
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 11:20:00",
+  "count": 27,
   "brief": "",
   "takeaways": [
-    "**今日最大新闻**：黄仁勋国会作证与 Nvidia 出口审查升级，直接引发美股 AI 行情回落。",
-    "**第二重要动态**：亚马逊发布新的开放权重模型与更快芯片，并以最高 1 亿美元联手 Lila Sciences 做材料发现。",
-    "**值得关注的趋势**：后训练进入“零数据自进化/防遗忘”阶段，VLA 与机器人策略通过环境规模化、插件式记忆快速逼近可用。"
+    "**今日最大新闻**：Black Forest Labs 收购 Mimic Robotics，生成式 AI 公司正式向制造业机器人延伸，具身智能竞争升温。",
+    "**第二重要动态**：OpenAI 财务显示营收高度依赖新模型发布节奏，\"发布驱动增长\"成为其估值与经营的核心变量。",
+    "**值得关注的趋势**：AI Agent 正承担真实工程任务——从用 Moat 批量移植 CUDA 到 ROCm，到面向公众的可视化与工具化，落地速度明显加快。"
   ],
   "items": [
     {
-      "title": "My recent talks on the state of post-training & open models",
-      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "source": "Interconnects",
-      "time": "Mon, 30 Nov 2026 14:15:28 GMT",
+      "title": "AI debates debunked",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "source": "Ben's Bites",
+      "time": "Fri, 11 Dec 2026 14:02:23 GMT",
       "heat": "",
-      "summary": "I haven’t had as much time to write in the last month because I’ve been giving a flurry of talks and lectures on our research here at Interconnects and for my new post-training non-profit, Trillium Labs . The recordings and slides are all available and likely of interest to many of my subscribers. O...",
+      "summary": "Today’s research powered by friend of the Bites, Parallel . I know a bit about AI, so at Christmas dinner I’m the one who gets asked about AI. Everyone’s used AI a bit, read a scary headline or two, and wants to know what’s actually going on. So instead of mumbling “it depends” and reaching for more...",
       "insight": "",
       "section": "newsletter_picks"
     },
     {
-      "title": "Open-source AI without Jensen",
-      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "source": "Interconnects",
-      "time": "Sat, 14 Nov 2026 12:23:15 GMT",
+      "title": "I dunno why I make some things",
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "source": "Ben's Bites",
+      "time": "Tue, 08 Dec 2026 14:02:42 GMT",
       "heat": "",
-      "summary": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem. Nvidia still has the financial interests in supporting open models, which are to avoid concentration in power among a few customers who would develop their own chips and reduce Nvidia’s p...",
+      "summary": "I love Christmas. One game I take part in is ‘Whamageddon’. Those not familiar, it’s simple, you have to avoid hearing Last Christmas by Wham before the big day. Which is tricky. P.s. The full interactive version of this post is here . Why am I telling you this? Well I recently followed Jess who’s a...",
       "insight": "",
       "section": "newsletter_picks"
     },
     {
-      "title": "How big is the open model economy today?",
-      "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-      "source": "Interconnects",
-      "time": "Wed, 04 Nov 2026 16:35:44 GMT",
+      "title": "How do you know what to ask AI",
+      "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
+      "source": "Ben's Bites",
+      "time": "Tue, 01 Dec 2026 14:03:50 GMT",
       "heat": "",
-      "summary": "My longest running agent testbed has been building the Interconnects Dashboard — an aggregator of all of the best data on open model adoption and performance from across the web. This dashboard is freely available and becoming quite useful. Still, all the measurements we have on open model adoption ...",
+      "summary": "Coincidentally today’s partner is Parallel , which I use daily for all AI-search and research. Last week in the pub, my mate Dave said he loves Claude. He’s a normal guy, property investor, not technical in the slightest. He uses it for numbers, reports, and even made himself a newsletter, but is ba...",
+      "insight": "",
+      "section": "newsletter_picks"
+    },
+    {
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": "Interconnects",
+      "time": "Fri, 11 Dec 2026 14:29:50 GMT",
+      "heat": "",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I’...",
+      "insight": "",
+      "section": "newsletter_picks"
+    },
+    {
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "source": "Interconnects",
+      "time": "Mon, 07 Dec 2026 22:01:39 GMT",
+      "heat": "",
+      "summary": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page ), or our new merch , which I worked on for a while to only create stuff that is high-quality and will last. I appreci...",
+      "insight": "",
+      "section": "newsletter_picks"
+    },
+    {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "Interconnects",
+      "time": "Wed, 02 Dec 2026 19:56:47 GMT",
+      "heat": "",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky’s Inking 2 Small. As we get into the flow of these, let us know...",
       "insight": "",
       "section": "newsletter_picks"
     },
@@ -70,338 +100,38 @@
       "section": "newsletter_picks"
     },
     {
-      "title": "ChinAI #383: China’s struggling robotics companies",
-      "url": "https://chinai.substack.com/p/chinai-383-chinas-struggling-robotics-e5a",
-      "source": "ChinAI",
-      "time": "Mon, 23 Nov 2026 18:02:42 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… it could still be Hawkeye football’s year (apologies to paid subscribers for the double-send — I forgot to make the initial email available to all) …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Gua...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "ChinAI #382: Around the Horn (28th episode)",
-      "url": "https://chinai.substack.com/p/chinai-382-around-the-horn-28th-episode",
-      "source": "ChinAI",
-      "time": "Mon, 16 Nov 2026 17:57:12 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… it really could be Hawkeye football’s year (to sneak into the playoffs ahead of an undeserving 3-loss SEC team) …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "ChinAI #381: China’s Venture Capital Market is Defying Common Sense",
-      "url": "https://chinai.substack.com/p/chinai-381-chinas-venture-capital",
-      "source": "ChinAI",
-      "time": "Mon, 09 Nov 2026 12:12:31 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… it really could be Hawkeye football’s year …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model (everyone gets the same content but those who can pay support access...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "How do you know what to ask AI",
-      "url": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
-      "source": "Ben's Bites",
-      "time": "Tue, 01 Dec 2026 14:03:50 GMT",
-      "heat": "",
-      "summary": "Coincidentally today’s partner is Parallel , which I use daily for all AI-search and research. Last week in the pub, my mate Dave said he loves Claude. He’s a normal guy, property investor, not technical in the slightest. He uses it for numbers, reports, and even made himself a newsletter, but is ba...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Commitment issues (app edition)",
-      "url": "https://www.bensbites.com/p/commitment-issues-app-edition",
-      "source": "Ben's Bites",
-      "time": "Tue, 24 Nov 2026 14:04:45 GMT",
-      "heat": "",
-      "summary": "Last week, a mathematician spent six weeks with Claude and proved the Riemann hypothesis. A maths problem nobody had cracked since 1859. Then there’s me. I built a clock. P.s. The full interactive version of this post is here . Something in my tiny pea brain stops me working out What time is 10am PT...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "My wife thinks AI is a person",
-      "url": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
-      "source": "Ben's Bites",
-      "time": "Thu, 19 Nov 2026 14:08:21 GMT",
-      "heat": "",
-      "summary": "The other day my wife was chatting with AI. P.s. The full interactive version of this post is here . So let’s overlook the actual impossibilities and find out. Before we do the maths, people have been trying versions of this for 256 years. Nearly all of them shut down or got caught. None of them cam...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Memia #2026.47 Nature positive🌿📊 riemann solution🧮 dark periodic table⚛️🌑 cognitive industrialisation🧠🏭 tinfoil bunkers🧱🛡️ humans.md📄🧑 LAWS and disorder🦿🕊️ machine god🎬🌌 undisciplinary🎓",
-      "url": "https://memia.substack.com/p/memia-202647-nature-positive-riemann",
-      "source": "Memia",
-      "time": "Wed, 25 Nov 2026 00:12:34 GMT",
-      "heat": "",
-      "summary": "Welcome to Memia #2026.47, yet another weekly speedrun through what’s been happening at the frontier of AI, emerging tech and [trans-]humanity’s accelerating future. As always, thanks for reading!🙏 This newsletter is now largely produced using Memia Sensorium , this week using AI agents to ingest 98...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "AI Strategic Landscape Q4 2026",
-      "url": "https://memia.substack.com/p/ai-strategic-landscape-q4-2026",
-      "source": "Memia",
-      "time": "Sun, 22 Nov 2026 22:52:54 GMT",
-      "heat": "",
-      "summary": "Read more",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Memia #2026.46: sexpionage or hit job?🕵🏽‍♀️💋 carspreading🚗📏 millisecond bank runs🏦💸 materials world models🧪🔬⚙️ tidal shift🐧🌊 peerium🧩 artificial consciousness initiative💭",
-      "url": "https://memia.substack.com/p/memia-202646-sexpionage-or-hit-job",
-      "source": "Memia",
-      "time": "Wed, 18 Nov 2026 03:38:08 GMT",
-      "heat": "",
-      "summary": "Welcome to Memia #2026.46, another weekly full-spectrum scan through what’s been happening at the frontier of AI, emerging tech and humanity’s accelerating future. As always, thanks for being here!🙏 This newsletter is now largely produced using Memia Sensorium , this week using AI agents to ingest 9...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+      "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
       "source": "KDnuggets",
-      "time": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "time": "Fri, 11 Dec 2026 15:00:00 +0000",
       "heat": "",
-      "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
+      "summary": "We tested how AI handles clear questions and ambiguous business requests.",
       "insight": "",
       "section": "newsletter_picks"
     },
     {
-      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-      "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+      "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+      "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
       "source": "KDnuggets",
-      "time": "Tue, 01 Dec 2026 13:00:48 +0000",
+      "time": "Fri, 11 Dec 2026 13:00:00 +0000",
       "heat": "",
-      "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
+      "summary": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.",
       "insight": "",
       "section": "newsletter_picks"
     },
     {
-      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-      "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
       "source": "KDnuggets",
-      "time": "Tue, 01 Dec 2026 13:00:14 +0000",
+      "time": "Thu, 10 Dec 2026 15:00:00 +0000",
       "heat": "",
-      "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
+      "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
       "insight": "",
       "section": "newsletter_picks"
     },
     {
-      "title": "AI Is Changing Who Gets Hired Before It Changes How People Work",
-      "url": "https://ai2roi.substack.com/p/ai-is-changing-who-gets-hired-before",
-      "source": "AI to ROI",
-      "time": "Tue, 01 Dec 2026 13:30:57 GMT",
-      "heat": "",
-      "summary": "Most Enterprises Don’t Have a Well-Defined “AI Meets the Workforce” Plan On February 8, 2026, we published a story entitled “ The Big Story – The Great AI Jobs War .” Our bottom line at the time: AI isn’t coming for all jobs, but it is affecting which jobs exist and who gets them. CEOs have drunk th...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "AI to ROI Metric: Security Vulnerability Detection and Remediation",
-      "url": "https://ai2roi.substack.com/p/ai-to-roi-metric-security-vulnerability",
-      "source": "AI to ROI",
-      "time": "Wed, 25 Nov 2026 13:31:15 GMT",
-      "heat": "",
-      "summary": "AI Finds More Flaws, But Patching Is an Even Bigger Challenge AI finds vulnerabilities far faster than security teams can fix them. For example, VulnCheck’s analysis of Anthropic’s Glasswing ledger counts 26,153 security findings, 2,096 findings reported to maintainers, and 202 marked fixed. VulnChe...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "The Top Private AI-Native Companies Are Worth Over $3.5+ Trillion Combined",
-      "url": "https://ai2roi.substack.com/p/the-top-private-ai-native-companies",
-      "source": "AI to ROI",
-      "time": "Tue, 24 Nov 2026 13:32:01 GMT",
-      "heat": "",
-      "summary": "Unparalleled Innovation, Growth, and Funding Are Paying Off As one of the world’s most successful VC firms, Bessemer Venture Partners knows how to create buzz. On November 12, Bessemer released the AI 100, its first compendium of the world's top 100 private AI companies. It replaces the Cloud 100, w...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
-      "url": "https://huggingface.co/papers/2612.00577",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "+6",
-      "summary": "On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effective pairs difficult to curate. We introduce On-Policy Self-Evolution (OPSE), a zero-data method in which the model acts as a synthesizer, writing problems around strategies it might overlook as a solver. It expresses each strategy in a hint that only the teacher sees. The synthesizer's GRPO reward scales with hint-induced teacher-student divergence only when the hint preserves the model's majority answer (the most frequent sampled answer) and increases its share of completed responses. Each training round distills the student on generated problem-hint pairs with the lowest divergence early in student responses. The updated student initializes the next round. Across three model families and four competition math benchmarks, one round improves average accuracy by 1.5-3.3 points, versus at most 0.7 for zero-data baselines and 0.3 for OPSD and GRPO on curated data. Qwen3-4B rises from 55.7% before training to 59.0% after one round and 62.6% after three. Code is available at https://github.com/GasolSun36/OPSE.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance",
-      "url": "https://huggingface.co/papers/2611.39719",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "SCENARIO uses structured 3D physical scenes and object motion trajectories to guide a pretrained video diffusion model, improving physically controllable video generation and matching ground-truth physical responses.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
-      "url": "https://huggingface.co/papers/2611.40962",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
-      "url": "https://huggingface.co/papers/2611.40397",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Large language model (LLM) agents often work in stable workspaces that remain unchanged while they think. However, many real-world tasks require real-time perception and interaction with dynamic environments. To evaluate this capability, we introduce LiveCraft, a benchmark for long-horizon visual agents in real-time open worlds. Built on the open-world game Minecraft, LiveCraft contains eight survival stages, a continuous mainline, and 70 community maps. The default task set, LiveCraft-Lite, contains the stages, the mainline and 20 Lite maps, and LiveCraft-Full adds the other 50 maps. The survival tasks follow the progression toward defeating the Ender Dragon, with checkpoints from built-in advancements and task-specific goals. Community maps add parkour, mazes, dropper challenges and puzzles with different task demands on reaction speed and memory. In the primary Screen real-time (Screen-RT) setting, agents access the game only through screenshots and keyboard-mouse actions while the world keeps running, and a separate verifier checks progress directly from the game's world state. We evaluate four frontier agent systems built on Claude Code and Codex. Under Screen-RT, Claude Opus 5.5 with Claude Code achieves the highest mean scores, 30.3 on the stages and 10.8 on the Lite maps out of 100. Pausing the world tends to lower the death rate per hour of game time. Basic tools, which replace screenshots and keyboard-mouse control with tool calls, raise real-time stage scores to 1.7-2.7x those of Screen-RT. Together, these results show that current agent systems still have substantial room for improvement in long-horizon visual interaction with real-time open worlds.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
-      "url": "https://huggingface.co/papers/2611.40610",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inefficient. Direct reward-gradient methods such as ReFL, DRaFT-LV, DRTune, and LeapAlign improve efficiency by backpropagating differentiable rewards, but rely on truncated or partially detached surrogate paths that deviate from multi-step inference; consequently, increasing reward along the surrogate path does not guarantee higher quality on full inference rollouts. We propose Value-assisted Reinforcement Learning (VaRL), an on-policy endpoint-distillation framework that learns a differentiable approximation to the current policy's remaining denoising trajectory. In each round, a frozen snapshot of the current policy generates complete trajectories, from which a student velocity model learns scheduler-consistent endpoint predictions at intermediate states. The policy is then updated through a single local denoising step composed with the student endpoint map and a differentiable reward model, keeping the backward path short while anchoring supervision to recent full rollouts. Under local endpoint-accuracy and smoothness conditions, we bound the discrepancy between the student-induced adjoint and the full-rollout reward gradient. On FLUX.1-dev, VaRL achieves 0.4229 on HPSv2.1 and 78.58 on GenEval while maintaining stable reward growth over more than 10,000 updates. On Wanx-T2V-14B, our 20-step model achieves aesthetic and motion GSB gains of 44.33\\% and 33.33\\% over the pretrained model and consistently outperforms a ReFL-style baseline. Finally, simply averaging the trained teacher and student weights yields competitive 4-step and 8-step generators without extra distillation.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
-      "url": "https://huggingface.co/papers/2611.41757",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "WorldOlympiad 2.0 combines a self-evolving evaluation harness with Continuous Action Evaluation to assess embodied world models across simulators and embodiments, revealing that visual ratings can obscure trajectory errors.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-      "url": "https://huggingface.co/papers/2611.41797",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-      "url": "https://huggingface.co/papers/2611.35793",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Mem-TTT, a plug-in, self-supervised multimodal memory bank for pretrained VLAs. Parallel visual and action streams write frozen-VLM tokens and executed action chunks into bounded short-window fast-weight encoders, then recursively fold completed windows into a hierarchical merge tree in logarithmic depth. Supervised via timestamped recall to reconstruct past visual features and actions from raw demonstrations, memory learning decouples from policy control, unlocking exact offline causal caching and 7.1times faster policy optimization steps via near-zero-initialized gated adapters. Across VLA backbones, Mem-TTT boosts GR00T N1.7 on RMBench from 23.4% to 79.9%, nearly doubles π_{0.5} success on RoboMME while outperforming the benchmark's end-to-end TTT baseline by 12.7 points, and lifts four-task mean success on real-robot bimanual dexterous manipulation from 33.5% to 77.8%. Project website: https://mem-ttt.github.io/",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-      "url": "https://huggingface.co/papers/2611.38151",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich scenes, approaching frontier closed-source models (GPT-6.1). Project page: https://steller-chen.github.io/VideoRSI/",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
-      "url": "https://huggingface.co/papers/2611.41907",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provide a better source of cross-frame relations. We present DiffRAC, which uses a Wan video diffusion transformer, adapted with LoRA and then frozen, as the motion encoder of a counting model. For each video window, DiffRAC reads the query--key attention affinities between time steps of the input clip from several denoiser layers and averages them along temporal lags. Regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over the cycle length. Conditioned on this posterior, a query-based decoder predicts whether the window is repeating (activity) and how fast it repeats (frequency); their product is a local counting rate. Rates from overlapping windows are averaged on the original timeline by coverage normalization, integrated into a count, and calibrated, and an optional evidence-gated refinement step can further update the count. DiffRAC reaches 74.3% off-by-one accuracy (OBO) on RepCount-A and 87.6% on UCFRep. Trained only on RepCount-A, it transfers to UCFRep and Countix with 82.4% and 73.9% OBO.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
-      "url": "https://huggingface.co/papers/2612.00853",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "A diagnostic egocentric VideoQA benchmark, GROW, is presented for evaluating vision-language models on agricultural decision reasoning in real-world orchard operations, revealing gaps between agricultural knowledge and decision-level reasoning and highlighting visual perception as a bottleneck.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
-      "url": "https://huggingface.co/papers/2611.40814",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "On-policy self-distillation (OPSD) post-trains a model with token-level supervision from the model itself. However, the model serves as the teacher only when given privileged information from human-annotations. These annotations are costly for video and are fixed before training, so the student continues to train on questions that are already answered correctly. We propose MLLM-as-an-Annotator, an online data generation loop in which a multimodal large language model (MLLM) annotates raw videos at every training step. The MLLM annotator generates questions, pseudo-answers, and privileged information, which replace the human annotations that OPSD requires. The student and the MLLM annotator form a closed loop: the student is trained on the generated annotations, and the MLLM annotator is trained on feedback from the current student. Without any human annotation, our method improves Qwen3-VL-4B by 3.7 points on average across 10 video benchmarks, achieves the best results on all of them. Our method also outperforms OPSD trained on human annotations. These results suggest that the annotations for video post-training can be learned during training rather than collected in advance.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2611.39674",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Dozens of groups release small \"decision models\": open language models fine-tuned to answer a question about a record with one of a few labels. We ask what these separately trained releases have in common. Our Offset Split replaces a release's weight update at every changed matrix by its mean effect, a constant offset that cannot depend on the prompt, and keeps the input-dependent remainder apart. We audit 31 releases from 26 groups on three bases (Qwen3.5-4B, Qwen3.5-2B, Gemma-4-E4B). The offset alone reaches a plateau: +4.5 to +10.7 points on the Decision Index in 20 of the 22 releases that gain 8 to 25 points. It is sufficient, not necessary: without its offset, a release keeps a median 94% of its gain. Offsets of different groups point the same way, help the same benchmarks and can be exchanged. Their average, a Shared Offset added to an untouched base, gains +8.8 to +10.5 points with no training, where a fitted bias on the label logits gains at most +1.2. Fine-tunes for other purposes lack it, and our label-only adapters reach it and little more. What the strongest releases add is input-dependent and specific to each model.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2611.35529",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "Endogenous forgetting in on-policy reinforcement learning for LLM post-training is identified as a scaling barrier, and replaying successful trajectories mitigates it by reducing forgetting and improving solution coverage.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.00862",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "As coding agents write a growing share of software, automated code review becomes increasingly necessary. Training capable reviewers calls for scaling verifiable tasks and verified trajectories. However, code review produces open-ended, natural-language findings whose correctness cannot be verified simply by running tests. We observe that pull request (PR) histories provide an implicit verification signal: discussions, code revisions, and other actions reveal which findings were accepted or fixed and which were withdrawn or rejected. Therefore, we introduce LegoReview, a pipeline that reconstructs reviewed code snapshots from merged GitHub PRs and uses their discussions and revisions to construct verifiable review tasks and verify training trajectories. From 556k merged PRs, we build 168k review tasks and 60k verified trajectories, spanning eight programming languages and eight finding categories such as correctness, maintainability, and design. Fine-tuning Qwen3.5-35B-A3B-Base on just 1k verified trajectories raises F1 score from 5.7 to 43.1 on our proposed LegoReview-Bench, and scaling to 60k raises it further to 56.1. Further, the benefits of review training extend to coding tasks like feature implementation and issue resolution: compared to coding-only training, joint training with review trajectories raises scores from 26.5 to 31.9 on DeepSWE and from 62.8 to 70.6 on SWE-bench Pro V2 Hard. Behavioral analysis suggests that review training encourages more frequent code checks during implementation and improves the recognition and revision of incorrect patches.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2611.41197",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "GroupRefBench and GroupRef100K support decoupled evaluation and training of multi-person reference-to-video models, and GroupRef improves identity preservation and person-specific action following through shared learnable anchors.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2611.30027",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth. We show that this is a property of current implementations, not of the format. NVBit instruction counts against Hopper's issue budget, about 7 thread instructions per byte on H200, give two causes: the kernels behind vLLM's 4-bit paths execute 2-6x that budget, and the kernels we counted serialize loading, decoding and matrix multiplies. A decode kernel that stays within the budget and overlaps decoding with loading (a TMA producer warp, a cache layout that feeds decoded values to the tensor cores from registers, swapped operands for small query groups) is, as a bare kernel, 1.10-1.48x faster than the faster of TensorRT-LLM's XQA and FlashAttention-4's native FP8 kernels at all 11 shapes we measured, and 1.22-1.76x when the 4-bit K and V run on FP8 tensor cores. In vLLM, with K mean removal, K rotation, four BF16 sinks and layer 0 in BF16, a decode step on Llama-3.1-8B is 1.12-1.64x faster than with FlashInfer FP8 at batch 8 and above (on par at batch 1; 1.04-1.18x on 32B and 72B models), the cache holds 1.63x as many tokens, and on five models the 95% intervals exclude accuracy losses larger than about 3.5 points against BF16 KV. At 120K tokens on Llama-3.1-8B our cache loses 15 points against BF16 KV, about as much as vLLM's default FP8 path, while offline FP8 storage alone loses 3 and our cache 10. One H200 absorbed 1.23-2.20x FP8's request rate in 600-s bursts from an empty cache (mostly one seed); a higher sustained rate we examined but did not establish. In Qwen2-family models that collapse under FP8 KV, keeping layer 0 (whose key mean comes from the key-projection bias) in BF16 restores them, one only partly.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2611.40532",
-      "source": "HF Papers",
-      "time": "2026-12-02",
-      "heat": "Trending",
-      "summary": "WRAP turns ordinary videos into an addressable, executable 3D scene state with grounded object variables, enabling multimodal large language models to perform more reliable spatial reasoning and scene editing.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "AgentGraph – A local-first graph of your online context for AI agents (MCP)",
-      "url": "https://agentgraph.simonwa.de/",
+      "title": "YouTube is cutting off 'fully AI' tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "Hacker News",
       "time": "Today",
       "heat": "1 points",
@@ -410,38 +140,8 @@
       "section": ""
     },
     {
-      "title": "Safety-case-based pacing is not the right way to pace",
-      "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-      "url": "https://compunity.ai/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Audiobook to Movie (Local)",
-      "url": "https://chapterframe.ai/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "AI-Written SQL (and Stored Procedures) from \"Works\" to \"Trusted\"",
-      "url": "https://github.com/SPLWare/SQLazy/blob/master/AI-Written%20SQL%20%20From%20%E2%80%9CWorks%E2%80%9D%20to%20%E2%80%9CTrusted%E2%80%9D.md",
+      "title": "Show HN: Free check – which AI shopping answers leave out your brand",
+      "url": "https://recommendgap.com",
       "source": "Hacker News",
       "time": "Today",
       "heat": "1 points",
@@ -450,8 +150,8 @@
       "section": ""
     },
     {
-      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
-      "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+      "url": "https://twostrangers.org",
       "source": "Hacker News",
       "time": "Today",
       "heat": "2 points",
@@ -460,58 +160,8 @@
       "section": ""
     },
     {
-      "title": "Ask HN: What do you think of this YouTube AI slop ad I was just served? [video]",
-      "url": "https://www.youtube.com/watch?v=ASPimIeI-_8",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "31 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
-      "url": "https://www.reuters.com/legal/government/perplexity-fends-off-some-claims-amazon-lawsuit-over-ai-shopping-agents-2026-12-01/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
-      "url": "https://news.ycombinator.com/item?id=50723971",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "3 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "No sign of autonomous AI in spending data",
-      "url": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "AI Advent Calendar 2026 · The Christkind's workshop",
-      "url": "https://rabauer.dev/advent/",
+      "title": "Visual editing for Astro, with no second source of truth",
+      "url": "https://github.com/SudoDevStudio/astro-ai",
       "source": "Hacker News",
       "time": "Today",
       "heat": "1 points",
@@ -520,8 +170,38 @@
       "section": ""
     },
     {
-      "title": "What Was Coding?",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "title": "Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust",
+      "url": "https://github.com/aizen-rs/aizen",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "2 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "2 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "OSAI Defense–Open Source AI Defense Organization",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
       "source": "Hacker News",
       "time": "Today",
       "heat": "6 points",
@@ -530,8 +210,28 @@
       "section": ""
     },
     {
-      "title": "Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)",
-      "url": "https://github.com/aattaran/subagents-mcp",
+      "title": "If History's Geniuses Asked AI [video]",
+      "url": "https://www.youtube.com/watch?v=mItmw9n2TFg",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "7 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+      "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565",
       "source": "Hacker News",
       "time": "Today",
       "heat": "2 points",
@@ -540,11 +240,41 @@
       "section": ""
     },
     {
-      "title": "SAFi: Open-source runtime governance and OS sandboxing for AI agents",
-      "url": "https://github.com/jnamaya/SAFi",
+      "title": "Race to protect the internet as AI cracks foundations of digital security",
+      "url": "https://www.rnz.co.nz/news/world/3177830/race-to-protect-the-internet-as-ai-cracks-foundations-of-digital-security",
       "source": "Hacker News",
       "time": "Today",
-      "heat": "1 points",
+      "heat": "6 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Dario Amodei Consults His Horse to Make Major Decisions",
+      "url": "https://www.gadgetreview.com/ai-billionaire-dario-amodei-consults-reads-his-horses-facial-expressions-to-make-major-decisions",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "7 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Types of AI-driven disempowerment, good and bad (Tyler Cowen)",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "2 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "OpenAI financials show its dependence on new model launches",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "4 points",
       "summary": "",
       "insight": "",
       "section": ""

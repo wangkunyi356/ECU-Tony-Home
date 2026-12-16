@@ -1,8 +1,529 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12 11:20:00",
-  "count": 0,
-  "brief": "",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 20:32:11",
+  "count": 52,
+  "brief": "今日时政焦点集中在迈阿密落幕的 G20 峰会：为期两天的会议以乌克兰问题为主导，最终发布《多拉尔宣言》，但在 AI 监管上几乎没有实质进展，暴露出美国与盟友在俄罗斯问题上的明显裂痕。与此同时，美国总统特朗普在闭幕时称\"普京想要一份协议，但泽连斯基不想\"，进一步凸显各方在停战路径上的分歧。俄乌在近五年战争爆发以来最大规模的一次换俘进入第二天，美国特使库什纳与威特科夫亲赴白俄罗斯监督，为紧张的战场之外留出一线外交空间。中国方面，习近平借 G20 平台强调中美应坚持\"战略稳定的建设性关系\"，并就 AI 发展提出以人民为中心的主张，还表示愿与巴西在 AI、关键矿产、卫星通信与金融领域深化合作。此外，乌克兰首都遭弹道导弹袭击致至少 7 人死亡，中东与黎巴嫩局势持续动荡，构成榜单之外的高风险背景音。\n\n1. **G20 迈阿密峰会闭幕并发布《多拉尔宣言》**：两天会议以乌克兰议题为主，AI 监管未获突破，美国与盟友分歧公开化。https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZ2Y4M25FSlZic0tKM1N0TGZLblBhdTV3dlh4blVZNlc5dlVRaFNwdFZMQndFd3p6Zm1fdjdUbm40a0xZR0NoeFpYMWJkMEpYQlZ3NnBmZHJmOTgxRXEycUlsM2llQzJmSjFpS08xazVaUGZXajlCZnBGQWI?oc=5\n2. **俄乌启动战争以来最大规模换俘**：交换在阿布扎比会谈后达成、于白俄罗斯进行，美国特使库什纳与威特科夫到场监督。https://www.bbc.co.uk/news/articles/cwdr18prkzj2o\n3. **习近平谈中美关系与 AI 治理**：称 2026 年是中美关系的\"历史性、标志性之年\"，主张两国坚持战略稳定的建设性关系，并倡导以人民为中心发展 AI。https://news.google.com/rss/articles/CBMifEFVX3lxTE5uWjh5N2xMcUF4Ri1CUG5BYWFDdGI2OTVtZmJVSDZqT0xZaTlJaGwxTmhpQU9PcUFtT0ZxS3lKX3hUUFRsUWYwci1kVmdtdDZnZTBQLVlNa2xXZ0UzcTE0U1o3TW9sTUZoVVlSQnR1U0haOVVMal9jVnM4U0k?oc=5\n4. **贝鲁特爆发冲突，黎巴嫩政府誓言解除真主党武装**：真主党动员支持者上街，首都出现抗议与冲突。https://www.bbc.co.uk/news/videos/cwkgr51gxm90o\n5. **以色列总理埃森科特誓言镇压暴力抗议**：反政府抗议被指带有\"种族主义\"色彩并转向暴力，总理承诺强力应对。https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
   "takeaways": [],
-  "items": []
+  "items": [
+    {
+      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 10:46:09 GMT",
+      "heat": "",
+      "summary": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Ukraine and Russia begin second day of biggest prisoner swap",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 11:55:00 GMT",
+      "heat": "",
+      "summary": "Ukraine and Russia begin second day of biggest prisoner swap Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Italy says Ukraine aid approved years ago still undelivered",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU19pTk9hUkpLaXhhX3NoX213SkRkdkdjRC1YYUJnejJ1Z1hHUGh5VW1BMnF6a1MtdjlBV01MclU2MmJWMWZSYWtBelZqQ2xwVzBJM3BVUHZjdFRPT215ajZNUlRXQ1luUndqa1JVSmVpcWgxUHUzc0czZlN5NW5TVEdhQ1k1WnlzVUtaR2ppbng5THdJUXNjdmdLZ3RfVjJmX1Nj?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 08:47:39 GMT",
+      "heat": "",
+      "summary": "Italy says Ukraine aid approved years ago still undelivered Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Trial over Swiss bar fire that killed 41 may be eight years away, lawyer warns",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZXdxZ0dZQ3Z1S09lU3ROYW4yN09nSi1aQ3dLQmZlbi1xNGhFNTByakNHMzNHek03cWVwWndLNkp1LWxGQUhOZkR4VE9LaFlZQTJYMGU2LVVCanoxc0ZhMHZVY0lBWkJSbUxvQWJpei1aa0sxcndIdHFSU1l2UVdNejZoUVI0U1NNTUZ6RDAtcGhCMXdhWWlqME82OGpWTHpSSFd6VFVPT3prRTd4dVZqMnZUaHV6a1V6V2VZ?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:52:00 GMT",
+      "heat": "",
+      "summary": "Trial over Swiss bar fire that killed 41 may be eight years away, lawyer warns Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 08:25:14 GMT",
+      "heat": "",
+      "summary": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "COMMENTARY: Morning Bid: Nvidia halved",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHEteWpJTlJleWdrNHc0OWJLRnk4Mi12MU9lYkpFbUJSaXc4S1UtMU5hbFNPWHNuLTcwMjZjbzhKZHFsX1hvMGFWeEpYUE1UdmVocnV6VVZsaDVZMDdKcUhycFVwRW1DTXQ1RlhQUjZ4OGZnanpralI3UEIzQ1VSU1k5Z0d4ZTA5NkhRVFhJX2dHSjZCdXQ0?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 11:38:27 GMT",
+      "heat": "",
+      "summary": "COMMENTARY: Morning Bid: Nvidia halved Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "China enters 2027 with upper hand as US trade tensions rumble on",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHdFVG9ram1mLVBaOVQ2b1RBd2g4YkRLSFR6VzhNMklHU1gzSXBneVl3Q19jWS1ISUFnSXNfTzFqWG1iME9yS0h4WDBYZUVLYVhIbHFzTmhrei0xX0VSWjdVV1M4NHNNcy1EUVM1a0FTUm8tSDBKZWExSGdmU3B4M3NUM3FsQkJjRVNQME56NzVUc0JsZUp4QlMzbGNHd1dVV3ZZYy11NXFFdw?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:24:23 GMT",
+      "heat": "",
+      "summary": "China enters 2027 with upper hand as US trade tensions rumble on Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5",
+      "source": "Reuters (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 07:26:36 GMT",
+      "heat": "",
+      "summary": "Cyberattack-hit Woolworths won't resume online shopping until New Year Reuters",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "World stocks fall after losses in major technology stocks deepen on Wall St - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:20:00 GMT",
+      "heat": "",
+      "summary": "World stocks fall after losses in major technology stocks deepen on Wall St AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 20:33:00 GMT",
+      "heat": "",
+      "summary": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 06:39:00 GMT",
+      "heat": "",
+      "summary": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one? - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 22:21:00 GMT",
+      "heat": "",
+      "summary": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one? AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "The US spent $3.9B on private immigrant detention centers. State oversight could suffer - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmExcEdVdWd3WXlUU1ZfR0tfWUYxbkZNTnRBT294ZzhXNFZwdW5XY21yWnd3OVdDdi1DRGNsdzQ2bXZmSFFhbzFTVFFMT1BtQU5iODlzY3Y1MGkxVXpMeDF4UHhaNkI5dlJVY2xiQjBmN0NfSU45ZWgxYnZ5bHA2NHFscmU1NjZqMy1INzVxUE5aSVh4NF9INDIwdUprSEFBOHVWWUdR?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 15:59:00 GMT",
+      "heat": "",
+      "summary": "The US spent $3.9B on private immigrant detention centers. State oversight could suffer AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR012Z3pOYV9lbTljdFNnZzR1Z3hRZ0lPa3ZKRG5uS3RkVkkxVTlnTjlraTFUZWVFYjRXdURhOWFYcGFYRVFVSC1HYlF2V25MUVI0RDQxcmMyY1p0SGxRcm5NeVZWd3Z5dUhEZFk4eWlibWxfZ00wWkdWbkVtbXlhbFN2R256M2RDSWdydkMzQklEQVdVZ0VPOA?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 16:03:00 GMT",
+      "heat": "",
+      "summary": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 19:20:00 GMT",
+      "heat": "",
+      "summary": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnlwMXpCTUFoOUdVbGJ5N0lmZlJLM2tlSTJjN3JlRmVWZGl6a01jcjVYNE5mRVlIV21IOGZCc09zc1o5ZjdsZ19TV180YWN4R2pzR2RCYmdrVWNXcmVzMlhVUTVDdU94bXQxby16OXQzQXpzLVVzdE5oTFY3aVlYaDRJS19lV0VHTkZvamtpZVRKTzdNRXAw?oc=5",
+      "source": "AP (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 02:16:00 GMT",
+      "heat": "",
+      "summary": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says AP News",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 10:24:10 GMT",
+      "heat": "",
+      "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Tue, 15 Dec 2026 22:00:03 GMT",
+      "heat": "",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 09:11:30 GMT",
+      "heat": "",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 12:26:52 GMT",
+      "heat": "",
+      "summary": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Banksy unveils mysterious new artwork in Wales",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 12:28:24 GMT",
+      "heat": "",
+      "summary": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 10:58:13 GMT",
+      "heat": "",
+      "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Wed, 16 Dec 2026 06:13:18 GMT",
+      "heat": "",
+      "summary": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "time": "Tue, 15 Dec 2026 22:01:19 GMT",
+      "heat": "",
+      "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Wed, 16 Dec 2026 10:02:36 GMT",
+      "heat": "",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Wed, 16 Dec 2026 01:44:27 GMT",
+      "heat": "",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Wed, 16 Dec 2026 11:36:02 GMT",
+      "heat": "",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Tue, 15 Dec 2026 21:32:38 GMT",
+      "heat": "",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Tue, 15 Dec 2026 18:02:43 GMT",
+      "heat": "",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Tue, 15 Dec 2026 19:32:53 GMT",
+      "heat": "",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Tue, 15 Dec 2026 17:02:38 GMT",
+      "heat": "",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "Tue, 15 Dec 2026 18:22:58 GMT",
+      "heat": "",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "The big mouths of Donald Trump and Vladimir Putin",
+      "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+      "source": "The Economist",
+      "time": "Tue, 15 Dec 2026 21:49:10 +0000",
+      "heat": "",
+      "summary": "From world leaders to weekly columnists, everyone does better with a word limit",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Before we reveal our country of the year, we assess past winners",
+      "url": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
+      "source": "The Economist",
+      "time": "Tue, 15 Dec 2026 21:20:07 +0000",
+      "heat": "",
+      "summary": "We sometimes hope a bit too much",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "The War Room newsletter: Songs of war",
+      "url": "https://www.economist.com/international/2026/12/14/the-war-room-newsletter-songs-of-war",
+      "source": "The Economist",
+      "time": "Mon, 14 Dec 2026 17:02:45 +0000",
+      "heat": "",
+      "summary": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Space: the final frontier of war",
+      "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+      "source": "The Economist",
+      "time": "Thu, 10 Dec 2026 14:07:35 +0000",
+      "heat": "",
+      "summary": "Countries are taking up arms in the cosmos",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Urgent: Xi says China, U.S. should remain committed to their constructive relationship of strategic stability - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUmtZR3JIN053X1c2dWR6dl9GS3BxZzRQbzkweUVSVE5SNzdESHVxZDFDU25YcHc3QmF2b05vZkJ1UXFiaWZnQndQX19VbkpXdWpPeC1jd2kxMW1oU2plTnBVWlVzM29PMFp3Z2J0Vk1sc2lPYWlEUUYtbC0?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 04:17:45 GMT",
+      "heat": "",
+      "summary": "Urgent: Xi says China, U.S. should remain committed to their constructive relationship of strategic stability Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi calls for upholding people-centered approach in AI development at G20 summit - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WWVpvdFl4dWN6ZFppZFBnQzlaeGtZNzhLZjBOM0FkbDJ0cWoyV3dkNldFZkNOc28ybG9Ialh3WEVXcDBoZ29zT1RlTVI1Q0JlcXRUVllGNmt1Y2UtNFV0aGJ5MkQxWlBEXzZJZjBDbFhsN3h2aHliNFJBUG8?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 21:20:30 GMT",
+      "heat": "",
+      "summary": "Xi calls for upholding people-centered approach in AI development at G20 summit Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UODFrdFc0S2FqQ2VmQmpvckJELUlpZWZPaEZmVU5vR2hnazFZbzRxRW5KTjhrV0dmRnNTYkV0NUtlMlpUbXJhb1E4SlZBMDJTVVB5ZUdsZHgwNUlWRnZrSUZBOExHd1lGY21wM2NhNlVURFFOMGZBb3d5Y1g?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 07:06:32 GMT",
+      "heat": "",
+      "summary": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi says China willing to deepen cooperation with Brazil in AI, critical minerals, satellite communications and finance - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVGwtVlNqWmJhdGZTY05RVlMtMUNkNU5MT0FqNWs3b3d5LXJnZDU5dExtX3FMM0huVzlxMkYyQUJfWks3djg2Qnp0cTQ3NWRMZEl0aFhES2E2MlpoVk9FcVJiMGVvZmpyT0VEMHhhdmFUSl82Yzg2QXFCQlo?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 00:25:45 GMT",
+      "heat": "",
+      "summary": "Xi says China willing to deepen cooperation with Brazil in AI, critical minerals, satellite communications and finance Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xinhua Middle East news summary at 2200 GMT, Dec. 15 - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ma0lSNzRIV0Z3UWRiMzkwS05jWU1nYXMwU1FFYW9RU1lfenpNRFFBLUpRTDZETWVTUEF6N2tTWWZDUHNEX3RScWE3QWhqRThYVXMtaWxuT2o0eVN3bEk4QVU1cUNyZHdMYy1PaU5tODlPemtvUTRpc2I0d0s?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 21:58:15 GMT",
+      "heat": "",
+      "summary": "Xinhua Middle East news summary at 2200 GMT, Dec. 15 Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xinhua News | Ballistic missile strikes kill at least 7 in Ukraine's capital - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92N3BBSi1Dbl9ZYXhJemwtTldSYnl2b2VKTk11dVBMTmJ6Nm96RFdUYVJIZmZ0UTh3SXFpbHN1V21fTFc0cnN0TERwVlVZWDU1akFOMnlKQWQ1U2h0YzFVQjdlLVFNV2JUQjB2OTlXNmlMLThMUzZhdFVlR1E?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 03:17:15 GMT",
+      "heat": "",
+      "summary": "Xinhua News | Ballistic missile strikes kill at least 7 in Ukraine's capital Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xinhua Asia-Pacific news summary at 1600 GMT, Dec. 15 - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNOHVIaGhDeFlaRWJUQUV6TXRKV0FPeGpGdzhpVXJ1R3ppV09jUTBzcU1kemQxb0xTY19EWkR4SGxHZkFfZ0ptOW9rR08yUl9LSUQ1VUlKWElrd2pGQWFwOXJRTkNaTmRJeGdOMUtJRlI4cTdpVUZFUi1xN1Y?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 16:00:30 GMT",
+      "heat": "",
+      "summary": "Xinhua Asia-Pacific news summary at 1600 GMT, Dec. 15 Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xinhua China news advisory -- Dec. 16 - Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoMWJxODZTQzh6QmVYTGFocjBkUzFTRE1qXzYycHhCRTYyeE9iNmV2bVRvdzZGZG9yZ2VGRXlEdEpjRktWUDF3QmRaMHRINDBmbldrY3hKM2x2aXdSZFZCb3JObzU5SlpDYlh6ZTVIMFl6Ui1EX19lYzlWUng?oc=5",
+      "source": "Xinhua 新华网 (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 03:10:15 GMT",
+      "heat": "",
+      "summary": "Xinhua China news advisory -- Dec. 16 Xinhua",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "China's steady growth anchors certainty in a world in flux - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0VmY3dpTE90UDNoUHA3UDV2cElVVEFNNDdONnEwRVJXaS1aZ3lmZ1BpcFZqb0tyaTcxMHBZcjBzMjd3SXJHekozWmlaOFZ1QVJwb0hfNjVnMmRRb2dCX29Qc2VMT0xpbVdCUzA1RzBLd05pSkZVamNkY0FiRW0zUWFheXRQUHRXdEJ3QTl0RzJFaWVJV044QXJCNA?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 22:22:55 GMT",
+      "heat": "",
+      "summary": "China's steady growth anchors certainty in a world in flux 央视网",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "China to expand domestic demand, strengthen employment-first policy in 2027: official - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjU1VW5TZEtha2lNY1hNUDdfRVFjNE5ObjVpM3JycFdLYXJhcmJPeW5LM0RqUmllb19jMWJ6UjB3bnZ6eEtpNWJHcDBXOUNhRTJSMjFBUm9HUDkzMjBHY3lfN0xqMm8wcDFEbktUTXRiNlVZaHl5UnNCdFlOMngyaS1fWWNzc0NVVFdpWDIxeGRLazNfZm5kbDBCSQ?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Tue, 15 Dec 2026 22:22:55 GMT",
+      "heat": "",
+      "summary": "China to expand domestic demand, strengthen employment-first policy in 2027: official 央视网",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi calls for upholding people-centered approach in AI development at G20 summit - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uWjh5N2xMcUF4Ri1CUG5BYWFDdGI2OTVtZmJVSDZqT0xZaTlJaGwxTmhpQU9PcUFtT0ZxS3lKX3hUUFRsUWYwci1kVmdtdDZnZTBQLVlNa2xXZ0UzcTE0U1o3TW9sTUZoVVlSQnR1U0haOVVMal9jVnM4U0k?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:39:56 GMT",
+      "heat": "",
+      "summary": "Xi calls for upholding people-centered approach in AI development at G20 summit CCTV.com English",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi says 2026 a historic and landmark year in China-U.S. relations - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGlYLV9rVndJTUlDczloZmh0Ul92ZlVSb0s4UUtPcXJwaGRXYS1oX3ZzVGdVQnRWYjl4MmtFalpaNlozSzRieklkUk5PMkFtVEpYcWRwYlh5Ti1LRmFLeFpBU29iNXVZWUZiTURGODZEaWFjMmd2czFrTUI?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:40:07 GMT",
+      "heat": "",
+      "summary": "Xi says 2026 a historic and landmark year in China-U.S. relations CCTV.com English",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Doral Declaration released at G20 Miami Summit - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZ2Y4M25FSlZic0tKM1N0TGZLblBhdTV3dlh4blVZNlc5dlVRaFNwdFZMQndFd3p6Zm1fdjdUbm40a0xZR0NoeFpYMWJkMEpYQlZ3NnBmZHJmOTgxRXEycUlsM2llQzJmSjFpS08xazVaUGZXajlCZnBGQWI?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:43:42 GMT",
+      "heat": "",
+      "summary": "Doral Declaration released at G20 Miami Summit CCTV.com English",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZGlENHdrM1hvd3dHV05OdmdLZGNyLV9LV0MyRFkxUENtOENWZkhzVkRBM2JTZ3hPVVF6ZlVJbXY4dGpUN1hSd3k3UmVZRkpBdEFINFY0cjVWc19IeHVSVzR6aXZhYkx4VlVnSDV2U2ZuLWZoQkVXcUstM18?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:43:42 GMT",
+      "heat": "",
+      "summary": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability CCTV.com English",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "China on track to meet annual growth target as new drivers gain strength - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JLTY3Z2d6RjF1cktvc1FQVkpYUUdPbkMxZnp4N1lZLWJqUVhKV3Zab0VHdGZhYzQ4MWVndVRJMjZLRlg1LW9RMW5lVldWMzZQNG95WFJ2RkhRenFEQldmQnlsR0pZZHUzSHhMRFNsLVZ3YnprTGtzSk9jek4?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:40:01 GMT",
+      "heat": "",
+      "summary": "China on track to meet annual growth target as new drivers gain strength CCTV.com English",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Xi calls for strengthening global energy, innovation cooperation at G20 summit - CCTV.com English",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VX3YwQmJ3c0N0ZzFhbFdoc01PQzR3RGswUy0yM3pqbWJrVmJXeGpJSkZSZGptZlBLeHhydk1CU2ZwNE4yOWdUbFU4WU1odzk1RHBXWl93anp2Y1VZQlZ6bTNuVHZiblV2dE9zMHlxLUFQdEh3a0ZlWG8tQWw?oc=5",
+      "source": "CCTV (Google News fallback)",
+      "time": "Wed, 16 Dec 2026 09:39:57 GMT",
+      "heat": "",
+      "summary": "Xi calls for strengthening global energy, innovation cooperation at G20 summit CCTV.com English",
+      "insight": "",
+      "section": ""
+    }
+  ]
 }

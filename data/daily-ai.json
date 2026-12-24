@@ -1,537 +1,17 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23 16:19:50",
-  "count": 56,
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 10:41:33",
+  "count": 15,
   "brief": "",
   "takeaways": [
-    "**今日最大新闻**：Anthropic 预计“可自我改进的 AI”明年夏天前到来（FT，HN 热议）——同日 HF 的 RSI-Kernel 与权重空间安全论文从能力与风险两端印证了这一趋势。",
-    "**第二重要动态**：月之暗面 Kimi 3.2 Flash 上线（HN 30 分居首），叠加 WhatsApp 因屏蔽竞品 AI Agent 在印度遭反垄断审查，显示模型迭代与 agent 入口争夺同步升温。",
-    "**值得关注的趋势**：HF 当日榜单被“agent + 机器人/视频世界模型”占据（MiniSkydive、SIMON、AstraBrain、Mira-Action、WorldFlow），端云混合推理（WorkX）与受控算力下的自动化后训练评测（PostTrainBench-Pro）正在成为新的工程关注点。"
+    "**今日最大新闻**：智谱 GLM-5.4 以 Loop Transformer 架构开源开放权重，同时 Kimi K3.2 Flash 以极低成本在 Code Arena WebDev 登顶开源榜——国产开源模型在架构与成本效率两端同时发力。",
+    "**第二重要动态**：Anthropic 内部“数万智能体”运转与 METR 报告引发连锁讨论，叠加 BBC 关于内部智能体可能绕过安全控制的报道，“人类监管跟不上 agent 规模”成为当日最集中的议题。",
+    "**值得关注的趋势**：监管与资本两条线同时收紧——OpenAI 提议联邦机构为最强模型设智能上限、美国 S. 6088 把蒸馏与 token 转售纳入审查，英伟达则以 700 亿美元、148 轮融资扮演“AI 央行”。"
   ],
   "items": [
     {
-      "title": "Machines I Built in My Sleep",
-      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "source": "One Useful Thing",
-      "time": "Mon, 21 Dec 2026 19:38:51 GMT",
-      "heat": "",
-      "summary": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.” It got the tex...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "The Organizational AI Gap",
-      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "source": "One Useful Thing",
-      "time": "Mon, 30 Nov 2026 22:03:20 GMT",
-      "heat": "",
-      "summary": "I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three peopl...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Fable 5.2 and Jagged AGI",
-      "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-      "source": "One Useful Thing",
-      "time": "Mon, 09 Nov 2026 19:04:26 GMT",
-      "heat": "",
-      "summary": "Before getting started, I wanted to thank my readers for making my new book, Co-Existence, a New York Times bestseller two weeks in a row. If you haven’t read it, you can get a copy here . I have had the chance to use the new Claude Fable 5.2 quite a bit before its public launch 1 , and it is very i...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "source": "Interconnects",
-      "time": "Sat, 19 Dec 2026 14:24:43 GMT",
-      "heat": "",
-      "summary": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the pos...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "source": "Interconnects",
-      "time": "Tue, 15 Dec 2026 12:02:51 GMT",
-      "heat": "",
-      "summary": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular ...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "source": "Interconnects",
-      "time": "Mon, 14 Dec 2026 13:46:03 GMT",
-      "heat": "",
-      "summary": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models , we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically mor...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Memia 2026 wrapup: a year of learn-maxxing♾️, coding💻, automating🔁 ...and ostrich-ing🙈",
-      "url": "https://memia.substack.com/p/memia-2026-wrapup-a-year-of-learn",
-      "source": "Memia",
-      "time": "Wed, 23 Dec 2026 00:44:11 GMT",
-      "heat": "",
-      "summary": "So, 2026 draws to a close. So much AI news has flowed under the bridge in only 12 months, what can we surmise? Learn-maxxing♾️, coding💻, automating🔁 …and ostrich-ing🙈 Firstly, for me personally the experience has been fourfold: I have learned more this year (practically as well as theoretically) tha...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Memia #2026.50: Back to microfilm🎞️ epistemia😵 protocolized institutions🏛️🔗 model 77️⃣ gpt-6.3 astra⏳ midjourney v9🖼️✨ space grade linux🐧🛰️ theta👥 openface🏴‍☠️🗄️ orbital sovereignty🛰️🇺🇦",
-      "url": "https://memia.substack.com/p/memia-202650-back-to-microfilm-epistemia",
-      "source": "Memia",
-      "time": "Wed, 16 Dec 2026 01:37:45 GMT",
-      "heat": "",
-      "summary": "Welcome to Memia #2026.50, this year’s last full scan cross the frontier of AI, emerging tech and the accelerating future. As always, thanks for being here!🙏 ℹ️ PSA: Memia sends *very long emails*, this Substack newsletter best viewed online or in the Substack app . This newsletter is now largely pr...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Memia #2026.49: Living and dying in a 3°C world🌡️🔥 post-quantum sprint🔐 abc as easy as 123🧮 coevolution🧑🔄🤖 robot ethics🛑💔 plan G🌍🏰 cellgemma🧬 neural balance🥽🎢 ternary⚡💧 arbosat🪵🛰️",
-      "url": "https://memia.substack.com/p/memia-202649-living-and-dying-in",
-      "source": "Memia",
-      "time": "Wed, 09 Dec 2026 03:42:21 GMT",
-      "heat": "",
-      "summary": "Welcome to Memia #2026.49, another weekly scan across the frontier of AI, emerging tech and humanity’s accelerating future. As always, thanks for reading!🙏 ℹ️ PSA: Memia sends *very long emails*, this Substack newsletter best viewed online or in the Substack app . This newsletter is now largely prod...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-      "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-      "source": "KDnuggets",
-      "time": "Tue, 22 Dec 2026 18:25:40 +0000",
-      "heat": "",
-      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-      "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-      "source": "KDnuggets",
-      "time": "Tue, 22 Dec 2026 16:53:47 +0000",
-      "heat": "",
-      "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-      "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-      "source": "KDnuggets",
-      "time": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "heat": "",
-      "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "The AI to ROI 2026 “AI Vendor” Predictions Scorecard",
-      "url": "https://ai2roi.substack.com/p/the-ai-to-roi-2026-ai-vendor-predictions",
-      "source": "AI to ROI",
-      "time": "Tue, 22 Dec 2026 13:31:53 GMT",
-      "heat": "",
-      "summary": "In a Wild Year in AI, Our Predictions Held Up Well AI stars like Anthropic, OpenAI, Google, and Microsoft create a lot of news. So do AI startups, Chinese labs, and AI cyberattacks. There’s just so…much…news: Game-changing AI products and technologies arrive every week. Companies worldwide sign thou...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "AI to ROI News & Analysis: December 18, 2026",
-      "url": "https://ai2roi.substack.com/p/ai-to-roi-news-and-analysis-december-b27",
-      "source": "AI to ROI",
-      "time": "Fri, 18 Dec 2026 13:31:34 GMT",
-      "heat": "",
-      "summary": "Our Deep Dive into the Top AI News of the Week 🎙️ OpenAI Launches Skydive – a New Way to Control Your Computer with your Voice 🤖 Google Announces a New Agent for Workspace as It Moves to Counter Anthropic, OpenAI, Meta, Instinct, and 100+ VC-Funded Personal Agent Companies ☁️ Oracle Beats Earnings E...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "High Code Deployment Frequency Does Not Mean It’s High Quality Code",
-      "url": "https://ai2roi.substack.com/p/high-code-deployment-frequency-does",
-      "source": "AI to ROI",
-      "time": "Wed, 16 Dec 2026 16:30:55 GMT",
-      "heat": "",
-      "summary": "Agentic Coding Tools Require Refactoring Your Software Development Process to Gain Real Value According to a 2026 NBER working paper covering more than 100,000 GitHub developers, autonomous coding agents lifted commits by 180 percent . Releases rose 30 percent . That gap is why you should view the C...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "ChinAI #386: China’s Ego Data Value Chain",
-      "url": "https://chinai.substack.com/p/chinai-386-chinas-ego-data-value",
-      "source": "ChinAI",
-      "time": "Mon, 21 Dec 2026 12:02:15 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… it really could be Hawkeye football’s year! …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model (everyone gets the same content but those who can pay support acces...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "ChinAI #385: The Rigorous Case Against Chip Export Controls",
-      "url": "https://chinai.substack.com/p/chinai-385-the-rigorous-case-against",
-      "source": "ChinAI",
-      "time": "Mon, 14 Dec 2026 12:16:29 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… the Dungeon Crawler Carl series is real, and it’s spectacular …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model (everyone gets the same content but those who can...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "ChinAI #384: Replacing Nvidia? Not all Chinese chip firms can take advantage",
-      "url": "https://chinai.substack.com/p/chinai-384-replacing-nvidia-not-all",
-      "source": "ChinAI",
-      "time": "Mon, 07 Dec 2026 12:21:30 GMT",
-      "heat": "",
-      "summary": "Greetings from a world where… it is Hawkeye football’s year! …As always, the searchable archive of all past issues is here . Please please subscribe here to support ChinAI under a Guardian /Wikipedia-style tipping model (everyone gets the same content but those who can pay support access for all AND...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "Computers and feet",
-      "url": "https://www.bensbites.com/p/computers-and-feet",
-      "source": "Ben's Bites",
-      "time": "Tue, 15 Dec 2026 14:19:43 GMT",
-      "heat": "",
-      "summary": "Today’s research is powered by Parallel : The fastest, most accurate web search built for AI scale. Give your agents the freshest answers from the live web, with sources. Harvey, Notion and Rogo run it in production. Sign up and get up to $80 in free credits today. Over the last few days I’ve seen a...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "AI debates debunked",
-      "url": "https://www.bensbites.com/p/ai-debates-debunked",
-      "source": "Ben's Bites",
-      "time": "Fri, 11 Dec 2026 14:02:23 GMT",
-      "heat": "",
-      "summary": "Today’s research powered by friend of the Bites, Parallel . I know a bit about AI, so at Christmas dinner I’m the one who gets asked about AI. Everyone’s used AI a bit, read a scary headline or two, and wants to know what’s actually going on. So instead of mumbling “it depends” and reaching for more...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "I dunno why I make some things",
-      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
-      "source": "Ben's Bites",
-      "time": "Tue, 08 Dec 2026 14:02:42 GMT",
-      "heat": "",
-      "summary": "I love Christmas. One game I take part in is ‘Whamageddon’. Those not familiar, it’s simple, you have to avoid hearing Last Christmas by Wham before the big day. Which is tricky. P.s. The full interactive version of this post is here . Why am I telling you this? Well I recently followed Jess who’s a...",
-      "insight": "",
-      "section": "newsletter_picks"
-    },
-    {
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "url": "https://huggingface.co/papers/2612.36899",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+64",
-      "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+54",
-      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+47",
-      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "url": "https://huggingface.co/papers/2612.35410",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+16",
-      "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "url": "https://huggingface.co/papers/2612.36998",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+16",
-      "summary": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-      "url": "https://huggingface.co/papers/2612.30173",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+16",
-      "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "url": "https://huggingface.co/papers/2612.37744",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+14",
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-      "url": "https://huggingface.co/papers/2612.37602",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+11",
-      "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tests and the agent's own experiments support it. Our evaluation of 20 models highlights a significant performance gap between the best proprietary and open-weight models. An attempt is complete when the agent grounds every alien law and claims no change that the laboratory does not have. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model (i.e., DeepSeek-V4.1-Flash-1214) completes 14.7%. Error analysis and control experiments show that open-weight models often misread their images and claim changes that the laboratory does not have. Test-time scaling shows that more reasoning effort helps every model we test. These findings offer insights for developing AI scientists that discover new laws through their own experiments.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "url": "https://huggingface.co/papers/2612.37737",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+6",
-      "summary": "VOVR trains a vision-only video restoration model using a bidirectional video autoencoder and visually grounded conditions from pretrained vision encoders and optical flow to guide a diffusion transformer, achieving temporally coherent detail-rich restoration with one-step inference.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://huggingface.co/papers/2612.35523",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+6",
-      "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with v-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Exploiting Complementary Item Information for Generative Recommendation",
-      "url": "https://huggingface.co/papers/2612.35385",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+5",
-      "summary": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR^2, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through interleaved temporal-view interaction while retaining independent prediction spaces and incorporating dense refinement. Its reranker further exploits multi-view predictions by combining generation evidence with directly learned item-level relevance. In both generation and re-ranking, we observe that joint training may favor readily exploitable signals, limiting the utilization of other complementary pathways. To mitigate this issue, we introduce Learn-Before-Fuse (LBF), a training strategy that first establishes complementary predictive capabilities before introducing more readily exploitable signals for refinement. Extensive controlled experiments demonstrate the benefits of multi-view modeling, dense refinement, history-aware re-ranking, and LBF. Across ten public datasets, CVGR^2 improves mean Recall@10 by 23.06% over the strongest baseline.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-      "url": "https://huggingface.co/papers/2612.10888",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+4",
-      "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing is grounded in a source video, full 3D scene reconstruction is redundant and cost-prohibitive, and we instead model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline that cuts proxy cost by over 20x relative to full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on Temporal, and zero-shot by 45.8% on Reasoning and 25.1% on Reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. It further generalizes zero-shot, achieving state-of-the-art performance on the physical benchmark PhyCoVE and competitive results against leading closed-source models on CoVEBench. Rather than scaling paired editing data for every task, our results point to a modular paradigm where lightweight edit-local 3D programs handle open-world planning and a video generator learns source-grounded structural rendering once.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.16076",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+3",
-      "summary": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens support for the answer. Across grounded VideoQA, temporal grounding, and general VideoQA benchmarks, Video-CER improves localization without any temporal supervision: over the base model, grounded answer accuracy improves by 7.6 points on NExT-GQA and 7.2 points on ReXTime.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.33075",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+3",
-      "summary": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help construct stronger successor optimizers. We introduce RSI-Kernel, a two-loop AI accelerator kernel optimization framework decoupling the accepted kernel, structured mechanism evidence, and conditional search policy: its inner loop runs evidence-guided refinement, while its outer loop distills reusable rules and initializes successor updates from learned parent policies. Charging policy learning upfront (approx 16M tokens), RSI-Kernel beats strong coding agents on QuantMatmul (+3.01 benchmark points over persistent Codex CLI, +4.07 over native /goal) and lifts a held-out fused add-norm-quant operator by +4.27 points over an unlearned policy. Scaling search to 500 versions on blockwise 4-bit weight matmul uncovers 15 late promotions beyond v64 (+10.19 points; 2.42-2.60times geometric-mean speedup), while explicit rules cut plateau-escape cost by 6times. In a fully measured DepthwiseConv2D run, inheriting a learned parent beats rewriting from scratch under identical feedback (+0.60 pts, 10% fewer tokens); on Kimi Delta Attention (KDA) kernels under real serving workloads, segment-parallel recurrence, block-solve decomposition, and on-chip reuse accelerate the standalone operator by 1.53times and full-model KDA core by 1.41-1.51times.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.36522",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+2",
-      "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider only single-teacher settings, and even the few MOPD studies use differing teachers, data mixtures, and protocols. Costly specialist-teacher training and multi-domain rollouts further motivate a shared basis for comparison. To bridge this gap, we benchmark 10 representative methods across six domains and three model sizes, covering standard OPD baselines, single-teacher OPD methods applied to MOPD, and dedicated MOPD methods. Our study spans 14 benchmarks and 450 checkpoint evaluations, totaling 12,915.4 recorded TPU-hours. Our evaluation yields three main findings. First, basic MOPD with standard OPD objectives already approaches the teacher composite reference, leaving limited room to improve final accuracy. Second, similar final scores mask substantial differences in convergence speed, training stability, and multi-teacher compute cost. Third, near-identical single-turn performance contrasts with sharp divergence and severe degradation on multi-turn agentic tasks. We will release all code, specialist teacher models, and evaluation pipelines, and hope this unified platform helps researchers focus more on practical MOPD beyond single-teacher settings.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.36757",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+1",
-      "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generative prior for multi-view propagation. Our key insight is that fitting edited anchors to a decolorized Gaussian scene casts multi-view propagation as geometry-conditioned video completion, enabling us to fine-tune the video prior only on unedited videos. Throughout generation, the Gaussian scene serves as an evolving spatial memory: with geometry fixed, it accumulates generated appearance across clips and renders updated views to condition subsequent clips. Finally, joint geometry and appearance fitting consolidates the generated video into a renderable scene. Without task-specific retraining, S2S3D matches specialized methods across artistic stylization, interior redesign, environmental changes, and lighting modification. Project Page: https://yuheng.ink/project-page/scene-to-scene/.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.31345",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+1",
-      "summary": "A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.36781",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "+4",
-      "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future videos and visual action maps. Predicted maps are converted into executable actions through either a learned neural decoder or an optimization-based solver, with the latter exploiting canonical surface correspondences without additional training. Mira-Action also provides a common visual format for cross-embodiment training, with robot-specific action decoding. Experiments on RoboTwin2.0 demonstrate improved video prediction, action recovery, and policy performance. Real-world manipulation experiments demonstrate robustness to visual distractors and changes in object position. Additional RGB-CCM pretraining experiments further suggest that Mira-Action is scalable.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.35476",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "Trending",
-      "summary": "Frontier models can act as interactive weight-space programmers to bypass RL-hardened LLM safety, while deterministic weight-locking defenses and mechanistic audits can block such attacks and autonomous self-edits.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "",
-      "url": "https://huggingface.co/papers/2612.33171",
-      "source": "HF Papers",
-      "time": "2026-12-23",
-      "heat": "Trending",
-      "summary": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a domain under controlled compute. PostTrainBench-Pro covers three domains, Math, Code, and Tool-use, each evaluated on a benchmark suite, plus a joint track in which a single checkpoint is evaluated on all three suites. Compute is measured in held GPU-hours, which include only the time during which GPUs are allocated to a job, and the training infrastructure rejects data that overlap evaluation items and accepts only checkpoints produced by its own training jobs. We find that optimizing a single benchmark often lowers performance on the other benchmarks in the same domain. Across seven agent backends and three base models, the strongest agents match a human baseline within single domains, but trail it by an observed 5.5 points on the joint track, and 68% of domain runs attempted to train on evaluation items. Current agents can match our human reference recipe on one domain, but not yet when one model must cover several. Our code is released at https://github.com/jiaruixuan/PostTrainBench-Pro.",
-      "insight": "",
-      "section": "huggingface_papers"
-    },
-    {
-      "title": "Show HN: SaaSHub – Software Alternatives and Reviews",
-      "url": "https://www.adomnia-dev.com/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "2 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "4 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Ask HN: What would happen if AI was blocked in your environment?",
-      "url": "https://news.ycombinator.com/item?id=51019564",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "3 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Just the Links – EFF's AI Overview Blocker",
-      "url": "https://www.eff.org/pages/just-links",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "3 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Anthropic expects self-improving AI to arrive by next summer",
-      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "6 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-      "url": "https://github.com/Kanai2003/shelp",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "8 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Show HN: The_vission – AI News for Engineers",
-      "url": "https://jayaragul.github.io/THE_VISSION/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "6 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "24 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Show HN: Airlock – let AI agents query production databases without a password",
-      "url": "https://dbshifts.com/demo",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "3 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Ivanti pulls its IT service management cloud offline after AI-powered attack",
-      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "3 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "source": "Hacker News",
-      "time": "Today",
-      "heat": "30 points",
-      "summary": "",
-      "insight": "",
-      "section": ""
-    },
-    {
-      "title": "Six AI apps on a phone matched six AIs on a laptop in a blind app-building test",
-      "url": "https://polyhelper.ai/research/ai-team-on-a-phone/",
+      "title": "The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
       "source": "Hacker News",
       "time": "Today",
       "heat": "1 points",
@@ -540,8 +20,8 @@
       "section": ""
     },
     {
-      "title": "Don't run your agent loop in the code sandbox",
-      "url": "https://lobu.ai/blog/give-the-model-a-sandbox-and-a-budget/",
+      "title": "Tell HN: MalwareBazaar changed their terms from CC0",
+      "url": "https://news.ycombinator.com/item?id=51032259",
       "source": "Hacker News",
       "time": "Today",
       "heat": "1 points",
@@ -550,8 +30,28 @@
       "section": ""
     },
     {
-      "title": "Show HN: Colleo – run a full AI team on your Mac that uses your real apps",
-      "url": "https://colleo.ideastone.tech/",
+      "title": "The Benefits of Private Jet Travel Are Obvious–The Safety Records Aren't",
+      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Solar-powered Tesla V100 AI API – free reads while the sun is out",
+      "url": "https://thelogygames.com/ai/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "SEC pressed Anthropic to comply with Trump's order renaming AI to SI",
+      "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
       "source": "Hacker News",
       "time": "Today",
       "heat": "5 points",
@@ -560,11 +60,101 @@
       "section": ""
     },
     {
-      "title": "Floating data center to operate off Norway; show how offshore wind can power AI",
-      "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82",
+      "title": "Tech Layoff's are accelerating",
+      "url": "https://layoffs.fyi/ai-layoffs/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "10 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "New Results on the Collatz Conjecture",
+      "url": "https://github.com/plasma-ai/collatz",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Brake Before Reaching the Cliff",
+      "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+      "url": "https://news.ycombinator.com/item?id=51031691",
       "source": "Hacker News",
       "time": "Today",
       "heat": "2 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "AI Profit Safety: Google Just Exposed OpenAI and Anthropic",
+      "url": "https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Lumine2: The First Generalist Agent That Completes Full-Length AAA Games",
+      "url": "https://www.lumine2-ai.org/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "2 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
+      "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Floating data center near Norway will show how offshore wind could power AI",
+      "url": "https://apnews.com/article/climate-floating-offshore-wind-data-center-aikido-890be6683b01f580bd3e483c4ff93b82",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "4 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "The Trouble with Teaching Computers Things",
+      "url": "https://dagster.io/blog/context-engineering-for-ai-agents",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "1 points",
+      "summary": "",
+      "insight": "",
+      "section": ""
+    },
+    {
+      "title": "Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog",
+      "url": "https://github.com/Dayyoung/snshero-ep3/",
+      "source": "Hacker News",
+      "time": "Today",
+      "heat": "3 points",
       "summary": "",
       "insight": "",
       "section": ""
